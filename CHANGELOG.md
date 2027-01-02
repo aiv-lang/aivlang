@@ -2,6 +2,10 @@
 
 This is the canonical version history for the language, compiler, Kit and runtime. See the [current guide](docs/research/current.md) for supported commands and limits. Each earlier entry describes its own snapshot. The [evidence index](docs/research/changelog.md) explains how to trace a change to its original tests.
 
+## Unreleased
+
+- The Kit now asks for a decision with `P003` when an effect list after an unread parameter leaves two possible meanings. For `f _who!Print Person`, write `f!Print _who Person` for a parameter of type `Person` or `f!Person,Print _who` for two effects. In dev.6 and dev.7 a build could drop the name `Person`.
+
 ## 0.3.1-dev.7
 
 - Fixed a regression in dev.5 that could stop `aivk grants --expect` from closing a service or activating forms during the [history walk of an erasure](docs/guide/pages/erasing-a-person.md#the-end). The short write batches still check the contract.
